@@ -86,7 +86,7 @@ const QuoteForm = () => {
         <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
           <CheckCircle className="text-green-600" size={48} />
         </div>
-        <h3 className="text-3xl font-bold text-[#0A2463] mb-4">
+        <h3 className="text-3xl font-bold text-[#091930] mb-4">
           ¡Solicitud Recibida!
         </h3>
         <p className="text-lg text-gray-600 mb-2">
@@ -102,12 +102,12 @@ const QuoteForm = () => {
   return (
     <div className="bg-white rounded-2xl shadow-2xl p-8 md:p-12">
       <div className="flex items-center justify-center mb-8">
-        <div className="w-16 h-16 bg-gradient-to-br from-[#0A2463] to-[#FB8B24] rounded-full flex items-center justify-center">
+        <div className="w-16 h-16 bg-gradient-to-br from-[#091930] to-[#7BA3D1] rounded-full flex items-center justify-center">
           <Calculator className="text-white" size={32} />
         </div>
       </div>
       
-      <h3 className="text-3xl font-bold text-[#0A2463] mb-4 text-center">
+      <h3 className="text-3xl font-bold text-[#091930] mb-4 text-center">
         Cotiza tu Importación
       </h3>
       <p className="text-center text-gray-600 mb-8">
@@ -117,7 +117,7 @@ const QuoteForm = () => {
       <form onSubmit={handleSubmit} className="space-y-6">
         {/* Company Information */}
         <div className="space-y-4">
-          <h4 className="text-lg font-semibold text-[#0A2463] border-b border-gray-200 pb-2">
+          <h4 className="text-lg font-semibold text-[#091930] border-b border-gray-200 pb-2">
             Información de la Empresa
           </h4>
           
@@ -188,7 +188,7 @@ const QuoteForm = () => {
 
         {/* Import Information */}
         <div className="space-y-4">
-          <h4 className="text-lg font-semibold text-[#0A2463] border-b border-gray-200 pb-2">
+          <h4 className="text-lg font-semibold text-[#091930] border-b border-gray-200 pb-2">
             Información de Importación
           </h4>
           
@@ -257,7 +257,7 @@ const QuoteForm = () => {
 
         {/* Current Costs */}
         <div className="space-y-4">
-          <h4 className="text-lg font-semibold text-[#0A2463] border-b border-gray-200 pb-2">
+          <h4 className="text-lg font-semibold text-[#091930] border-b border-gray-200 pb-2">
             Costos Actuales (USD)
           </h4>
           <p className="text-sm text-gray-600">
@@ -329,7 +329,7 @@ const QuoteForm = () => {
           <Button
             type="submit"
             disabled={isSubmitting}
-            className="w-full bg-gradient-to-r from-[#0A2463] to-[#FB8B24] hover:from-[#0d2d7a] hover:to-[#e07a1f] text-white py-6 text-lg font-semibold"
+            className="w-full bg-gradient-to-r from-[#091930] to-[#7BA3D1] hover:from-[#0A1F44] hover:to-[#6B9BD1] text-white py-6 text-lg font-semibold"
           >
             {isSubmitting ? (
               <>

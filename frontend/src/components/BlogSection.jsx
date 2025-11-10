@@ -35,14 +35,14 @@ const BlogSection = () => {
           {/* Header */}
           <div className="text-center mb-16">
             <div className="flex justify-center mb-4">
-              <div className="w-16 h-16 bg-gradient-to-br from-[#0A2463] to-[#FB8B24] rounded-full flex items-center justify-center">
+              <div className="w-16 h-16 bg-gradient-to-br from-[#091930] to-[#7BA3D1] rounded-full flex items-center justify-center">
                 <BookOpen className="text-white" size={32} />
               </div>
             </div>
-            <h2 className="text-4xl md:text-5xl font-bold text-[#0A2463] mb-4">
+            <h2 className="text-4xl md:text-5xl font-bold text-[#091930] mb-4">
               Blog y Guías
             </h2>
-            <div className="w-24 h-1 bg-[#FB8B24] mx-auto mb-6"></div>
+            <div className="w-24 h-1 bg-[#7BA3D1] mx-auto mb-6"></div>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
               Aprende sobre importaciones, logística internacional y comercio exterior con nuestros artículos especializados.
             </p>
@@ -55,7 +55,7 @@ const BlogSection = () => {
                 key={post.id}
                 className="bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 group cursor-pointer"
               >
-                <div className="h-48 bg-gradient-to-br from-[#0A2463] to-[#FB8B24] relative overflow-hidden">
+                <div className="h-48 bg-gradient-to-br from-[#091930] to-[#7BA3D1] relative overflow-hidden">
                   <div className="absolute inset-0 opacity-20">
                     <img
                       src="https://images.unsplash.com/photo-1634638022229-5a52221886dc"
@@ -64,7 +64,7 @@ const BlogSection = () => {
                     />
                   </div>
                   <div className="absolute top-4 left-4">
-                    <span className="bg-white/90 text-[#0A2463] px-3 py-1 rounded-full text-xs font-semibold">
+                    <span className="bg-white/90 text-[#091930] px-3 py-1 rounded-full text-xs font-semibold">
                       {post.category}
                     </span>
                   </div>
@@ -82,7 +82,7 @@ const BlogSection = () => {
                     </div>
                   </div>
                   
-                  <h3 className="text-xl font-bold text-[#0A2463] mb-3 group-hover:text-[#FB8B24] transition-colors">
+                  <h3 className="text-xl font-bold text-[#091930] mb-3 group-hover:text-[#7BA3D1] transition-colors">
                     {post.title}
                   </h3>
                   
@@ -90,7 +90,7 @@ const BlogSection = () => {
                     {post.excerpt}
                   </p>
                   
-                  <div className="flex items-center text-[#FB8B24] font-semibold group-hover:translate-x-2 transition-transform">
+                  <div className="flex items-center text-[#7BA3D1] font-semibold group-hover:translate-x-2 transition-transform">
                     Leer más
                     <ArrowRight size={18} className="ml-2" />
                   </div>
@@ -102,7 +102,7 @@ const BlogSection = () => {
           <div className="text-center mt-8">
             <Button
               variant="outline"
-              className="border-2 border-[#0A2463] text-[#0A2463] hover:bg-[#0A2463] hover:text-white"
+              className="border-2 border-[#091930] text-[#091930] hover:bg-[#091930] hover:text-white"
             >
               Ver todos los artículos
             </Button>
@@ -112,7 +112,7 @@ const BlogSection = () => {
         {/* Resources Section */}
         <div>
           <div className="text-center mb-12">
-            <h3 className="text-3xl font-bold text-[#0A2463] mb-4">
+            <h3 className="text-3xl font-bold text-[#091930] mb-4">
               Herramientas y Recursos Gratuitos
             </h3>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
@@ -127,11 +127,11 @@ const BlogSection = () => {
                 className="bg-gradient-to-br from-gray-50 to-white p-6 rounded-xl border border-gray-200 hover:shadow-xl transition-all duration-300 hover:-translate-y-2 cursor-pointer group"
               >
                 <div className="text-5xl mb-4">{resource.icon}</div>
-                <h4 className="text-lg font-bold text-[#0A2463] mb-2 group-hover:text-[#FB8B24] transition-colors">
+                <h4 className="text-lg font-bold text-[#091930] mb-2 group-hover:text-[#7BA3D1] transition-colors">
                   {resource.title}
                 </h4>
                 <p className="text-sm text-gray-600 mb-4">{resource.description}</p>
-                <div className="flex items-center text-[#FB8B24] text-sm font-semibold group-hover:translate-x-2 transition-transform">
+                <div className="flex items-center text-[#7BA3D1] text-sm font-semibold group-hover:translate-x-2 transition-transform">
                   Descargar
                   <ArrowRight size={16} className="ml-1" />
                 </div>

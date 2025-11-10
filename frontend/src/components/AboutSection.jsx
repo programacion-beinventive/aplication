@@ -31,10 +31,10 @@ const AboutSection = () => {
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-[#0A2463] mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold text-[#091930] mb-4">
             Quiénes Somos
           </h2>
-          <div className="w-24 h-1 bg-[#FB8B24] mx-auto mb-6"></div>
+          <div className="w-24 h-1 bg-[#7BA3D1] mx-auto mb-6"></div>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             Somos tu socio estratégico en logística internacional. Conectamos proveedores en Asia con empresas en México, gestionando cada detalle del proceso.
           </p>
@@ -50,7 +50,7 @@ const AboutSection = () => {
             />
           </div>
           <div>
-            <h3 className="text-3xl font-bold text-[#0A2463] mb-6">
+            <h3 className="text-3xl font-bold text-[#091930] mb-6">
               Nuestra Historia
             </h3>
             <p className="text-gray-700 mb-4 leading-relaxed">
@@ -74,10 +74,10 @@ const AboutSection = () => {
                 key={index}
                 className="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1"
               >
-                <div className="w-14 h-14 bg-gradient-to-br from-[#0A2463] to-[#FB8B24] rounded-lg flex items-center justify-center mb-4">
+                <div className="w-14 h-14 bg-gradient-to-br from-[#091930] to-[#7BA3D1] rounded-lg flex items-center justify-center mb-4">
                   <Icon className="text-white" size={28} />
                 </div>
-                <h4 className="text-xl font-bold text-[#0A2463] mb-2">{value.title}</h4>
+                <h4 className="text-xl font-bold text-[#091930] mb-2">{value.title}</h4>
                 <p className="text-gray-600">{value.description}</p>
               </div>
             );
@@ -86,12 +86,12 @@ const AboutSection = () => {
 
         {/* Timeline */}
         <div className="bg-white rounded-2xl shadow-xl p-8 md:p-12">
-          <h3 className="text-3xl font-bold text-[#0A2463] mb-12 text-center">
+          <h3 className="text-3xl font-bold text-[#091930] mb-12 text-center">
             Nuestra Trayectoria
           </h3>
           <div className="relative">
             {/* Timeline Line */}
-            <div className="absolute left-8 md:left-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-[#0A2463] to-[#FB8B24] transform md:-translate-x-1/2"></div>
+            <div className="absolute left-8 md:left-1/2 top-0 bottom-0 w-1 bg-gradient-to-b from-[#091930] to-[#7BA3D1] transform md:-translate-x-1/2"></div>
             
             {timeline.map((item, index) => (
               <div
@@ -101,14 +101,14 @@ const AboutSection = () => {
                 }`}
               >
                 <div className="flex items-center md:justify-center mb-4">
-                  <div className="absolute left-8 md:left-1/2 w-6 h-6 bg-[#FB8B24] rounded-full border-4 border-white shadow-lg transform md:-translate-x-1/2 z-10"></div>
+                  <div className="absolute left-8 md:left-1/2 w-6 h-6 bg-[#7BA3D1] rounded-full border-4 border-white shadow-lg transform md:-translate-x-1/2 z-10"></div>
                 </div>
                 <div className="ml-20 md:ml-0">
                   <div className="bg-gradient-to-br from-gray-50 to-white p-6 rounded-xl shadow-md hover:shadow-lg transition-shadow">
-                    <span className="text-2xl font-bold text-[#FB8B24] block mb-2">
+                    <span className="text-2xl font-bold text-[#7BA3D1] block mb-2">
                       {item.year}
                     </span>
-                    <h4 className="text-xl font-bold text-[#0A2463] mb-2">
+                    <h4 className="text-xl font-bold text-[#091930] mb-2">
                       {item.title}
                     </h4>
                     <p className="text-gray-600">{item.description}</p>

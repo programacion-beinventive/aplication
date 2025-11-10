@@ -33,11 +33,11 @@ const Header = () => {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <div className="flex items-center space-x-2">
-            <div className="w-10 h-10 bg-gradient-to-br from-[#0A2463] to-[#FB8B24] rounded-lg flex items-center justify-center">
+            <div className="w-10 h-10 bg-gradient-to-br from-[#091930] to-[#7BA3D1] rounded-lg flex items-center justify-center">
               <span className="text-white font-bold text-xl">D2D</span>
             </div>
             <span className={`text-xl font-bold transition-colors ${
-              isScrolled ? 'text-[#0A2463]' : 'text-white'
+              isScrolled ? 'text-[#091930]' : 'text-white'
             }`}>
               Door2Door
             </span>
@@ -47,7 +47,7 @@ const Header = () => {
           <nav className="hidden lg:flex items-center space-x-8">
             <button
               onClick={() => scrollToSection('inicio')}
-              className={`transition-colors hover:text-[#FB8B24] ${
+              className={`transition-colors hover:text-[#7BA3D1] ${
                 isScrolled ? 'text-gray-700' : 'text-white'
               }`}
             >
@@ -55,7 +55,7 @@ const Header = () => {
             </button>
             <button
               onClick={() => scrollToSection('nosotros')}
-              className={`transition-colors hover:text-[#FB8B24] ${
+              className={`transition-colors hover:text-[#7BA3D1] ${
                 isScrolled ? 'text-gray-700' : 'text-white'
               }`}
             >
@@ -63,7 +63,7 @@ const Header = () => {
             </button>
             <button
               onClick={() => scrollToSection('servicios')}
-              className={`transition-colors hover:text-[#FB8B24] ${
+              className={`transition-colors hover:text-[#7BA3D1] ${
                 isScrolled ? 'text-gray-700' : 'text-white'
               }`}
             >
@@ -71,7 +71,7 @@ const Header = () => {
             </button>
             <button
               onClick={() => scrollToSection('industrias')}
-              className={`transition-colors hover:text-[#FB8B24] ${
+              className={`transition-colors hover:text-[#7BA3D1] ${
                 isScrolled ? 'text-gray-700' : 'text-white'
               }`}
             >
@@ -79,7 +79,7 @@ const Header = () => {
             </button>
             <button
               onClick={() => scrollToSection('blog')}
-              className={`transition-colors hover:text-[#FB8B24] ${
+              className={`transition-colors hover:text-[#7BA3D1] ${
                 isScrolled ? 'text-gray-700' : 'text-white'
               }`}
             >
@@ -87,7 +87,7 @@ const Header = () => {
             </button>
             <button
               onClick={() => scrollToSection('faq')}
-              className={`transition-colors hover:text-[#FB8B24] ${
+              className={`transition-colors hover:text-[#7BA3D1] ${
                 isScrolled ? 'text-gray-700' : 'text-white'
               }`}
             >
@@ -95,7 +95,7 @@ const Header = () => {
             </button>
             <Button
               onClick={() => scrollToSection('cotizador')}
-              className="bg-[#FB8B24] hover:bg-[#e07a1f] text-white"
+              className="bg-[#7BA3D1] hover:bg-[#6B9BD1] text-white"
             >
               Cotizar Ahora
             </Button>
@@ -118,43 +118,43 @@ const Header = () => {
             <nav className="flex flex-col space-y-4">
               <button
                 onClick={() => scrollToSection('inicio')}
-                className="text-left px-4 py-2 text-gray-700 hover:text-[#FB8B24] hover:bg-gray-50"
+                className="text-left px-4 py-2 text-gray-700 hover:text-[#7BA3D1] hover:bg-gray-50"
               >
                 Inicio
               </button>
               <button
                 onClick={() => scrollToSection('nosotros')}
-                className="text-left px-4 py-2 text-gray-700 hover:text-[#FB8B24] hover:bg-gray-50"
+                className="text-left px-4 py-2 text-gray-700 hover:text-[#7BA3D1] hover:bg-gray-50"
               >
                 Nosotros
               </button>
               <button
                 onClick={() => scrollToSection('servicios')}
-                className="text-left px-4 py-2 text-gray-700 hover:text-[#FB8B24] hover:bg-gray-50"
+                className="text-left px-4 py-2 text-gray-700 hover:text-[#7BA3D1] hover:bg-gray-50"
               >
                 Servicios
               </button>
               <button
                 onClick={() => scrollToSection('industrias')}
-                className="text-left px-4 py-2 text-gray-700 hover:text-[#FB8B24] hover:bg-gray-50"
+                className="text-left px-4 py-2 text-gray-700 hover:text-[#7BA3D1] hover:bg-gray-50"
               >
                 Industrias
               </button>
               <button
                 onClick={() => scrollToSection('blog')}
-                className="text-left px-4 py-2 text-gray-700 hover:text-[#FB8B24] hover:bg-gray-50"
+                className="text-left px-4 py-2 text-gray-700 hover:text-[#7BA3D1] hover:bg-gray-50"
               >
                 Blog
               </button>
               <button
                 onClick={() => scrollToSection('faq')}
-                className="text-left px-4 py-2 text-gray-700 hover:text-[#FB8B24] hover:bg-gray-50"
+                className="text-left px-4 py-2 text-gray-700 hover:text-[#7BA3D1] hover:bg-gray-50"
               >
                 FAQ
               </button>
               <Button
                 onClick={() => scrollToSection('cotizador')}
-                className="mx-4 bg-[#FB8B24] hover:bg-[#e07a1f] text-white"
+                className="mx-4 bg-[#7BA3D1] hover:bg-[#6B9BD1] text-white"
               >
                 Cotizar Ahora
               </Button>

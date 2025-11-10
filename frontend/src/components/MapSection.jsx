@@ -55,10 +55,10 @@ const MapSection = () => {
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-[#0A2463] mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold text-[#091930] mb-4">
             Cobertura y Rutas
           </h2>
-          <div className="w-24 h-1 bg-[#FB8B24] mx-auto mb-6"></div>
+          <div className="w-24 h-1 bg-[#7BA3D1] mx-auto mb-6"></div>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             Conectamos los principales puertos de China con toda la república mexicana
           </p>
@@ -66,7 +66,7 @@ const MapSection = () => {
 
         {/* Map Visualization */}
         <div className="mb-16">
-          <div className="bg-gradient-to-br from-[#0A2463] to-[#0d2d7a] rounded-2xl p-8 md:p-12 text-white relative overflow-hidden">
+          <div className="bg-gradient-to-br from-[#091930] to-[#0A1F44] rounded-2xl p-8 md:p-12 text-white relative overflow-hidden">
             {/* Decorative Background */}
             <div className="absolute inset-0 opacity-10">
               <img
@@ -86,7 +86,7 @@ const MapSection = () => {
                   
                   <div className="space-y-4">
                     <div className="flex items-start space-x-3">
-                      <div className="w-8 h-8 bg-[#FB8B24] rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <div className="w-8 h-8 bg-[#7BA3D1] rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                         <Anchor size={16} />
                       </div>
                       <div>
@@ -96,7 +96,7 @@ const MapSection = () => {
                     </div>
                     
                     <div className="flex items-start space-x-3">
-                      <div className="w-8 h-8 bg-[#FB8B24] rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <div className="w-8 h-8 bg-[#7BA3D1] rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                         <MapPin size={16} />
                       </div>
                       <div>
@@ -106,7 +106,7 @@ const MapSection = () => {
                     </div>
                     
                     <div className="flex items-start space-x-3">
-                      <div className="w-8 h-8 bg-[#FB8B24] rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <div className="w-8 h-8 bg-[#7BA3D1] rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                         <TrendingUp size={16} />
                       </div>
                       <div>
@@ -139,7 +139,7 @@ const MapSection = () => {
 
         {/* Mexican Ports */}
         <div>
-          <h3 className="text-3xl font-bold text-[#0A2463] mb-8 text-center">
+          <h3 className="text-3xl font-bold text-[#091930] mb-8 text-center">
             Puertos de Entrada en México
           </h3>
           
@@ -150,7 +150,7 @@ const MapSection = () => {
                 className="bg-gradient-to-br from-gray-50 to-white p-6 rounded-xl shadow-md hover:shadow-xl transition-all hover:-translate-y-1 border border-gray-200"
               >
                 <div className="text-5xl mb-4">{port.icon}</div>
-                <h4 className="text-xl font-bold text-[#0A2463] mb-2">{port.name}</h4>
+                <h4 className="text-xl font-bold text-[#091930] mb-2">{port.name}</h4>
                 <div className="space-y-1 text-sm text-gray-600">
                   <div>
                     <span className="font-semibold">Región:</span> {port.region}

@@ -8,10 +8,10 @@ const TeamSection = () => {
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-[#0A2463] mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold text-[#091930] mb-4">
             Presencia Binacional
           </h2>
-          <div className="w-24 h-1 bg-[#FB8B24] mx-auto mb-6"></div>
+          <div className="w-24 h-1 bg-[#7BA3D1] mx-auto mb-6"></div>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             Con oficinas propias en China y México, garantizamos control directo en cada etapa de tu importación.
           </p>
@@ -25,7 +25,7 @@ const TeamSection = () => {
               alt="Equipo Door2Door"
               className="w-full h-96 object-cover"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#0A2463]/80 to-transparent flex items-end">
+            <div className="absolute inset-0 bg-gradient-to-t from-[#091930]/80 to-transparent flex items-end">
               <div className="p-8 text-white">
                 <h3 className="text-3xl font-bold mb-2">Nuestro Equipo</h3>
                 <p className="text-lg">
@@ -43,34 +43,34 @@ const TeamSection = () => {
               key={location.id}
               className="bg-gradient-to-br from-gray-50 to-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-gray-100"
             >
-              <div className="w-16 h-16 bg-gradient-to-br from-[#0A2463] to-[#FB8B24] rounded-full flex items-center justify-center mb-6">
+              <div className="w-16 h-16 bg-gradient-to-br from-[#091930] to-[#7BA3D1] rounded-full flex items-center justify-center mb-6">
                 <MapPin className="text-white" size={32} />
               </div>
               
-              <h3 className="text-2xl font-bold text-[#0A2463] mb-2">
+              <h3 className="text-2xl font-bold text-[#091930] mb-2">
                 {location.location}
               </h3>
               
-              <div className="inline-block bg-[#FB8B24]/10 text-[#FB8B24] px-3 py-1 rounded-full text-sm font-medium mb-6">
+              <div className="inline-block bg-[#7BA3D1]/10 text-[#7BA3D1] px-3 py-1 rounded-full text-sm font-medium mb-6">
                 {location.type}
               </div>
               
               <div className="space-y-3 mb-6">
                 <div className="flex items-start space-x-3">
-                  <MapPin size={18} className="text-[#FB8B24] mt-1 flex-shrink-0" />
+                  <MapPin size={18} className="text-[#7BA3D1] mt-1 flex-shrink-0" />
                   <span className="text-gray-600 text-sm">{location.address}</span>
                 </div>
                 <div className="flex items-center space-x-3">
-                  <Phone size={18} className="text-[#FB8B24] flex-shrink-0" />
+                  <Phone size={18} className="text-[#7BA3D1] flex-shrink-0" />
                   <span className="text-gray-600 text-sm">{location.phone}</span>
                 </div>
                 <div className="flex items-center space-x-3">
-                  <Mail size={18} className="text-[#FB8B24] flex-shrink-0" />
+                  <Mail size={18} className="text-[#7BA3D1] flex-shrink-0" />
                   <span className="text-gray-600 text-sm">{location.email}</span>
                 </div>
               </div>
               
-              <div className="flex items-center space-x-2 text-[#0A2463]">
+              <div className="flex items-center space-x-2 text-[#091930]">
                 <Users size={20} />
                 <span className="font-semibold">{location.staff} profesionales</span>
               </div>
@@ -79,7 +79,7 @@ const TeamSection = () => {
         </div>
 
         {/* Value Proposition */}
-        <div className="mt-16 bg-gradient-to-r from-[#0A2463] to-[#0d2d7a] rounded-2xl p-8 md:p-12 text-white">
+        <div className="mt-16 bg-gradient-to-r from-[#091930] to-[#0A1F44] rounded-2xl p-8 md:p-12 text-white">
           <div className="grid md:grid-cols-2 gap-8 items-center">
             <div>
               <h3 className="text-3xl font-bold mb-4">
@@ -91,15 +91,15 @@ const TeamSection = () => {
             </div>
             <div className="grid grid-cols-2 gap-6">
               <div className="bg-white/10 backdrop-blur-sm p-6 rounded-xl">
-                <div className="text-4xl font-bold text-[#FB8B24] mb-2">8</div>
+                <div className="text-4xl font-bold text-[#7BA3D1] mb-2">8</div>
                 <div className="text-sm">Profesionales en China</div>
               </div>
               <div className="bg-white/10 backdrop-blur-sm p-6 rounded-xl">
-                <div className="text-4xl font-bold text-[#FB8B24] mb-2">17</div>
+                <div className="text-4xl font-bold text-[#7BA3D1] mb-2">17</div>
                 <div className="text-sm">Profesionales en México</div>
               </div>
               <div className="bg-white/10 backdrop-blur-sm p-6 rounded-xl col-span-2">
-                <div className="text-4xl font-bold text-[#FB8B24] mb-2">24/7</div>
+                <div className="text-4xl font-bold text-[#7BA3D1] mb-2">24/7</div>
                 <div className="text-sm">Cobertura y atención continua</div>
               </div>
             </div>

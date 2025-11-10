@@ -29,21 +29,21 @@ const HeroSection = () => {
           transform: `translateY(${offsetY * 0.5}px)`,
         }}
       >
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0A2463]/95 via-[#0A2463]/85 to-[#0A2463]/70"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-[#091930]/95 via-[#091930]/85 to-[#091930]/70"></div>
       </div>
 
       {/* Content */}
       <div className="relative z-10 container mx-auto px-4 h-full flex items-center">
         <div className="max-w-3xl">
           <div className="inline-block mb-6">
-            <span className="bg-[#FB8B24]/20 text-[#FB8B24] px-4 py-2 rounded-full text-sm font-medium backdrop-blur-sm border border-[#FB8B24]/30">
+            <span className="bg-[#7BA3D1]/20 text-[#7BA3D1] px-4 py-2 rounded-full text-sm font-medium backdrop-blur-sm border border-[#7BA3D1]/30">
               Más de 20 años de experiencia
             </span>
           </div>
           
           <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
             Importa desde Asia
-            <span className="block text-[#FB8B24]">sin complicaciones</span>
+            <span className="block text-[#7BA3D1]">sin complicaciones</span>
           </h1>
           
           <p className="text-xl md:text-2xl text-gray-200 mb-8 leading-relaxed">
@@ -54,7 +54,7 @@ const HeroSection = () => {
             <Button
               onClick={scrollToQuote}
               size="lg"
-              className="bg-[#FB8B24] hover:bg-[#e07a1f] text-white text-lg px-8 py-6 group"
+              className="bg-[#7BA3D1] hover:bg-[#6B9BD1] text-white text-lg px-8 py-6 group"
             >
               Cotiza tu importación
               <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" />
@@ -63,7 +63,7 @@ const HeroSection = () => {
             <Button
               size="lg"
               variant="outline"
-              className="border-2 border-white text-white hover:bg-white hover:text-[#0A2463] text-lg px-8 py-6 backdrop-blur-sm"
+              className="border-2 border-white text-white hover:bg-white hover:text-[#091930] text-lg px-8 py-6 backdrop-blur-sm"
               onClick={() => {
                 const element = document.getElementById('nosotros');
                 if (element) element.scrollIntoView({ behavior: 'smooth' });
@@ -76,15 +76,15 @@ const HeroSection = () => {
           {/* Stats */}
           <div className="grid grid-cols-3 gap-8 mt-16">
             <div className="text-center">
-              <div className="text-4xl font-bold text-[#FB8B24] mb-2">20+</div>
+              <div className="text-4xl font-bold text-[#7BA3D1] mb-2">20+</div>
               <div className="text-sm text-gray-300">Años de experiencia</div>
             </div>
             <div className="text-center">
-              <div className="text-4xl font-bold text-[#FB8B24] mb-2">5,000+</div>
+              <div className="text-4xl font-bold text-[#7BA3D1] mb-2">5,000+</div>
               <div className="text-sm text-gray-300">Cargas entregadas</div>
             </div>
             <div className="text-center">
-              <div className="text-4xl font-bold text-[#FB8B24] mb-2">98%</div>
+              <div className="text-4xl font-bold text-[#7BA3D1] mb-2">98%</div>
               <div className="text-sm text-gray-300">Satisfacción</div>
             </div>
           </div>

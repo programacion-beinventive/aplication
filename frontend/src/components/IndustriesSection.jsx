@@ -25,10 +25,10 @@ const IndustriesSection = () => {
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold text-[#0A2463] mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold text-[#091930] mb-4">
             Industrias que Atendemos
           </h2>
-          <div className="w-24 h-1 bg-[#FB8B24] mx-auto mb-6"></div>
+          <div className="w-24 h-1 bg-[#7BA3D1] mx-auto mb-6"></div>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             Experiencia comprobada en múltiples sectores. Tu industria es nuestra especialidad.
           </p>
@@ -43,10 +43,10 @@ const IndustriesSection = () => {
                 key={industry.id}
                 className="group bg-gradient-to-br from-gray-50 to-white p-6 rounded-xl shadow-md hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-gray-100 cursor-pointer"
               >
-                <div className="w-14 h-14 bg-gradient-to-br from-[#0A2463] to-[#FB8B24] rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
+                <div className="w-14 h-14 bg-gradient-to-br from-[#091930] to-[#7BA3D1] rounded-lg flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
                   <Icon className="text-white" size={28} />
                 </div>
-                <h3 className="text-lg font-bold text-[#0A2463] mb-2 group-hover:text-[#FB8B24] transition-colors">
+                <h3 className="text-lg font-bold text-[#091930] mb-2 group-hover:text-[#7BA3D1] transition-colors">
                   {industry.name}
                 </h3>
                 <p className="text-sm text-gray-600">{industry.description}</p>
@@ -67,13 +67,13 @@ const IndustriesSection = () => {
                 alt={`Industria ${index + 1}`}
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#0A2463]/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+              <div className="absolute inset-0 bg-gradient-to-t from-[#091930]/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
             </div>
           ))}
         </div>
 
         {/* Success Stories Highlight */}
-        <div className="bg-gradient-to-br from-[#0A2463] to-[#0d2d7a] rounded-2xl p-8 md:p-12 text-white">
+        <div className="bg-gradient-to-br from-[#091930] to-[#0A1F44] rounded-2xl p-8 md:p-12 text-white">
           <div className="grid md:grid-cols-2 gap-8 items-center">
             <div>
               <h3 className="text-3xl font-bold mb-4">
@@ -84,34 +84,34 @@ const IndustriesSection = () => {
               </p>
               <ul className="space-y-3">
                 <li className="flex items-center space-x-3">
-                  <div className="w-2 h-2 bg-[#FB8B24] rounded-full"></div>
+                  <div className="w-2 h-2 bg-[#7BA3D1] rounded-full"></div>
                   <span>Electrónicos: 1,200+ contenedores</span>
                 </li>
                 <li className="flex items-center space-x-3">
-                  <div className="w-2 h-2 bg-[#FB8B24] rounded-full"></div>
+                  <div className="w-2 h-2 bg-[#7BA3D1] rounded-full"></div>
                   <span>Textil: 800+ contenedores</span>
                 </li>
                 <li className="flex items-center space-x-3">
-                  <div className="w-2 h-2 bg-[#FB8B24] rounded-full"></div>
+                  <div className="w-2 h-2 bg-[#7BA3D1] rounded-full"></div>
                   <span>Ferretería: 600+ contenedores</span>
                 </li>
                 <li className="flex items-center space-x-3">
-                  <div className="w-2 h-2 bg-[#FB8B24] rounded-full"></div>
+                  <div className="w-2 h-2 bg-[#7BA3D1] rounded-full"></div>
                   <span>Hogar: 500+ contenedores</span>
                 </li>
               </ul>
             </div>
             <div className="grid grid-cols-2 gap-4">
               <div className="bg-white/10 backdrop-blur-sm p-6 rounded-xl text-center">
-                <div className="text-4xl font-bold text-[#FB8B24] mb-2">8</div>
+                <div className="text-4xl font-bold text-[#7BA3D1] mb-2">8</div>
                 <div className="text-sm">Industrias principales</div>
               </div>
               <div className="bg-white/10 backdrop-blur-sm p-6 rounded-xl text-center">
-                <div className="text-4xl font-bold text-[#FB8B24] mb-2">50+</div>
+                <div className="text-4xl font-bold text-[#7BA3D1] mb-2">50+</div>
                 <div className="text-sm">Tipos de productos</div>
               </div>
               <div className="bg-white/10 backdrop-blur-sm p-6 rounded-xl text-center col-span-2">
-                <div className="text-4xl font-bold text-[#FB8B24] mb-2">100%</div>
+                <div className="text-4xl font-bold text-[#7BA3D1] mb-2">100%</div>
                 <div className="text-sm">Adaptación a tus necesidades</div>
               </div>
             </div>
